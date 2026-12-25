@@ -308,7 +308,7 @@ on:
         description: "Set the kernel repository."
         required: false
         default: "ophub/kernel"
-        type: choice
+        type: string
         options:
           - ophub/kernel
       kernel_usage:
