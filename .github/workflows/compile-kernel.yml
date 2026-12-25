@@ -25,6 +25,7 @@ on:
         type: choice
         options:
           - all
+          - 5.15.y
           - 6.1.y
           - 6.6.y
           - 6.12.y
